@@ -1,8 +1,6 @@
 @@||freedns.controld.com^$important
 @@||nextdns.io^$important
 @@||nordvpn.com^$important
-||mask.icloud.com^$dnsrewrite=NXDOMAIN;;
-||mask-h2.icloud.com^$dnsrewrite=NXDOMAIN;;
 @@||netflix.com^$important
 @@||doh.dns.apple.com^$important
 @@||cdn-media.brightline.tv^$important
