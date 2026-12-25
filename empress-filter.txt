@@ -1,3 +1,5 @@
+@@||mask.icloud.com^$important
+@@||mask-h2.icloud.com^$important
 @@||freedns.controld.com^$important
 @@||nextdns.io^$important
 @@||nordvpn.com^$important
